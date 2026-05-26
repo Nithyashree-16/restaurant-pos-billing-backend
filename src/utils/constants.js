@@ -1,0 +1,11 @@
+const ORDER_STATUS = {
+  ACTIVE: "ACTIVE",
+  HOLD: "HOLD",
+  PAID: "PAID",
+  REFUNDED: "REFUNDED",
+  PAYMENT_PENDING: "PAYMENT_PENDING"
+};
+
+module.exports = {
+  ORDER_STATUS
+};
